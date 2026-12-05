@@ -107,6 +107,6 @@ Seat number (or 0 to finish): 0
 Confirm booking of 2 seat(s)? (YES/NO): YES
 
 ## Contributions
-Juriel David Villacampa - (files)(work)
+Juriel David Villacampa - Added subclasses and organized all the codes.
 
-Heart Davy Galabo -  (files)(work)
+Heart Davy Galabo -  Added the main class, the parent class, and updated the README.
