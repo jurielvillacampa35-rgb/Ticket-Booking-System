@@ -33,7 +33,7 @@ Regular - 1000 pesos
 VIP - 3000 pesos
 
 ## Project Structure
-TicketBookingSystem/
+TicketBookingSystem
 
 - Bookable.java      Interface with book() and cancel()
 - Seat.java          Abstract parent class implementing Bookable
@@ -91,7 +91,9 @@ Requires Java 14 or newer, because the menu uses arrow-style switch statements.
 [V] View seats  [B] Book seats  [E] Exit
 
 Choose: B
+
 Enter seat numbers one at a time. 
+
 Enter 0 to finish.
 
 Seat number (or 0 to finish): V1
