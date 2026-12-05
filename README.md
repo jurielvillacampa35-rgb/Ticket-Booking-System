@@ -88,7 +88,9 @@ Main holds a Seat[] array and calls each seat's getPrice() and getStatus() throu
 Requires Java 14 or newer, because the menu uses arrow-style switch statements.
 
 ## Sample Run
-[V] View seats  [B] Book seats  [E] Exit
+[V] View seats 
+[B] Book seats 
+[E] Exit
 
 Choose: B
 
