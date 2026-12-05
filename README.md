@@ -27,6 +27,7 @@ Letters are not case-sensitive, so v, b, and e also work.
 Seat type: Regular and VIP
       
 Price (pesos):
+
 Regular - 1000 pesos
 
 VIP - 3000 pesos
@@ -88,16 +89,22 @@ Requires Java 14 or newer, because the menu uses arrow-style switch statements.
 
 ## Sample Run
 [V] View seats  [B] Book seats  [E] Exit
+
 Choose: B
 Enter seat numbers one at a time. 
 Enter 0 to finish.
+
 Seat number (or 0 to finish): V1
 Added seat V1.
+
 Seat number (or 0 to finish): A2
 Added seat A2.
+
 Seat number (or 0 to finish): 0
+
 Confirm booking of 2 seat(s)? (YES/NO): YES
 
 ## Contributions
 Juriel David Villacampa - (files)(work)
+
 Heart Davy Galabo -  (files)(work)
