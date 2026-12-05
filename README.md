@@ -89,7 +89,9 @@ Requires Java 14 or newer, because the menu uses arrow-style switch statements.
 
 ## Sample Run
 [V] View seats 
+
 [B] Book seats 
+
 [E] Exit
 
 Choose: B
