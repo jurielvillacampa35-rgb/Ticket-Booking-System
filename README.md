@@ -3,6 +3,7 @@ A menu-driven Java console application that sells seats for a single event. It w
 
 ## Members
 Juriel David Villacampa BSIT 2A 
+
 Heart Davy Galabo BSIT 2A 
 
 ## Features
@@ -15,18 +16,20 @@ Heart Davy Galabo BSIT 2A
 
 ## Menu
 [V] View seats
+
 [B] Book seats 
+
 [E] Exit
 
 Letters are not case-sensitive, so v, b, and e also work.
 
 ## Pricing
-Seat type: 
-  - Regular   
-  - VIP      
+Seat type: Regular and VIP
+      
 Price (pesos):
-Regular - 250 pesos
-VIP - 500 pesos
+Regular - 1000 pesos
+
+VIP - 3000 pesos
 
 ## Project Structure
 TicketBookingSystem/
@@ -78,14 +81,12 @@ Main holds a Seat[] array and calls each seat's getPrice() and getStatus() throu
 2. Open a terminal in the folder containing the .java files.
 3. Compile:
    javac.java
-
 4. Run:
    java Main
    
 Requires Java 14 or newer, because the menu uses arrow-style switch statements.
 
 ## Sample Run
-
 [V] View seats  [B] Book seats  [E] Exit
 Choose: B
 Enter seat numbers one at a time. 
